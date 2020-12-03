@@ -10,4 +10,8 @@ A bandwith filter could be used to reduce HF-noise(low pass) and then a high-pas
 [Sample code](https://de.mathworks.com/matlabcentral/fileexchange/30947-gaussian-bandpass-filter-for-image-processing?product=IA)
 
 
+# Samples
 
+(ue 3- >histogram equilization)
+(ue 3-> median filtering)
+(ue 4 -> adaptive median filtering)
