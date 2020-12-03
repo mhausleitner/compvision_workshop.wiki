@@ -1,3 +1,11 @@
-# Threshold: not a good idea, global value would override all darker points and only empowers the brightest one. For threshold aproach we could use an algorith working on only neighbour regions
+# Threshold: 
 
-# 
+
+not a good idea, global value would override all darker points and only empowers the brightest one. For threshold aproach we could use an algorithm working on only neighbour regions
+
+# Filter:
+
+A bandwith filter could be used to reduce HF-noise(low pass) and then a high-pass to equalize grey levels
+
+[Sample code](https://de.mathworks.com/matlabcentral/fileexchange/30947-gaussian-bandpass-filter-for-image-processing?product=IA)
+
