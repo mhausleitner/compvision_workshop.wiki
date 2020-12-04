@@ -11,10 +11,9 @@ A bandwith filter could be used to reduce HF-noise(low pass) and then a high-pas
 
 
 # Filtering, histogram:
- Looks like a snowball exploded...
 
 * histogram equilization
-  TBD
+  Looks like a snowball exploded...
 * median filtering:
   Sharper picture but far from expected
 * adaptive median filtering: 
