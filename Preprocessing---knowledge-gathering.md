@@ -19,3 +19,11 @@ A bandwith filter could be used to reduce HF-noise(low pass) and then a high-pas
 * adaptive median filtering: 
   Algorithm taken from: [Gonzalez / Woods - Digital Image Processing 2nd Ed. P241]
   Image looks little bit "sharper"
+
+# Blob detection
+
+## Blobs, filtered by size, masked onto original image and contrast adjusted
+[[/files/blobs/blobs-contrast-adjusted.png|Blobs constrast adjusted]]
+
+[Screenshots, zipped](files/blobs/SAR-blobs.zip "Blob screenshots, zipped")
+
